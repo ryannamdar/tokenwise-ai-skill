@@ -57,9 +57,9 @@ You can override its defaults at any time:
 TokenWise is free to use. If you find it useful, you can support its continued maintenance voluntarily.
 
 - **Support email:** namdarryan49@gmail.com
-- **Ethereum wallet:** `0x32874724cf8456aD37002a09b83f48591EDEAF31`
-- **Network:** Ethereum Mainnet
+- **Ethereum Mainnet address:** `0x32874724cf8456aD37002a09b83f48591EDEAF31`
+- **Polygon PoS address:** `0x32874724cf8456aD37002a09b83f48591EDEAF31`
 
-You can send ETH or supported tokens such as USDT (ERC-20) and USDC (ERC-20) to this address. For token donations, make sure the sending wallet uses **Ethereum Mainnet**. Do not send assets on another network to this address unless that network is explicitly listed here.
+This same EVM wallet address is used on both networks. You can donate ETH or supported tokens on Ethereum Mainnet, and POL or supported tokens (such as USDT/USDC, where available) on Polygon PoS. **Choose the correct network when sending:** Ethereum assets must be sent on Ethereum Mainnet; Polygon assets must be sent on Polygon PoS. Do not send assets on an unlisted network.
 
 No payment is required to use, copy, or modify TokenWise. Never share a wallet recovery phrase or private key.
