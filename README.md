@@ -56,6 +56,6 @@ You can override its defaults at any time:
 
 TokenWise is free to use. If you find it useful, you can support its continued maintenance voluntarily.
 
-Support contact: **[support email to be added]**
+Support contact: **namdarryan49@gmail.com**
 
 No payment is required to use, copy, or modify TokenWise.
